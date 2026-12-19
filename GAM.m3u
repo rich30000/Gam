@@ -180,8 +180,7 @@ http://iptvcdn.airlinktt.co/ttorigin03/live/smil:NICK_JR.smil/playlist.m3u8
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://static.epg.best/us/TeenNick.us.png",TEEN NICK
 http://iptvcdn.airlinktt.co/ttorigin03/live/smil:TEEN_NICK.smil/playlist.m3u8
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://static.epg.best/us/Nickelodeon.us.png",NICKELODEON
-
-
+http://181.78.79.131:8000/play/a0qm
 #EXTINF:-1 group-title="KIDS" tvg-ID="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Tooncast_logo.svg",TOONCAST
 http://line.megacdn.live/live/WWR1K8V4/TTF9SJKY/96649.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/teentitans/images/8/89/Toonami_logo.png/" group-title="Undefined",Toonami East
@@ -371,7 +370,7 @@ http://iptvcdn.airlinktt.co/ttorigin07/live/smil:SHOW.smil/playlist.m3u8
 #EXTINF:-1 group-title="MOVIES" tvg-ID="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Cosmo_TV_logo.svg/1280px-Cosmo_TV_logo.svg.png",COSMO
 http://iptvcdn.airlinktt.co/ttorigin01/live/smil:COSMO.smil/playlist.m3u8
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/HBO2_logo.png",HBO2
-http://line.megacdn.live/live/WWR1K8V4/TTF9SJKY/96621.ts
+http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/1024px-HBO_Signature.svg.png",HBO SIGNATURE
 http://iptvcdn.airlinktt.co/ttorigin07/live/smil:HBO_SIGNATURE.smil/playlist.m3u8
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://static.epg.best/br/HBOPlusBrasil.br.png",HBO CARIBBEAN
@@ -491,7 +490,7 @@ https://younghollywood-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzQNdREQTDAFeTfO-lpVc5NSwjdfgArUxm9RJsGk1AKw&s=10",TCM HD
 http://line.megacdn.live/live/WWR1K8V4/TTF9SJKY/96647.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.ctfassets.net/meyk1q8emdlo/5Z5cdMK4UYkEFr1lkq5atm/fd75920251aeb9ae9d0398441bc0c390/channel-logo-network.png" group-title="Undefined",LOL! Network
-https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OutdoorChannel.us@HD",Outdoor Channel
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
